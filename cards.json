@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "textTh": " Login Postman บน Web User Name : dev01@adidigi.com Password : ***********",
+    "textEn": " Login Postman on Web User Name : dev01@adidigi.com Password : ***********",
+    "image": "image/0001.png" 
+  },{
+    "id": 2,
+    "textTh": "เลือก workspace ชื่อ Adi Tracel API",
+    "textEn": "Select workspace Adi Tracel API",
+    "image": "image/0002.png"
+  },{
+    "id": 3,
+    "textTh": "เลือก collection ชื่อ Manual Adi TraveTek API และ กดปุ่ม View complete documentation",
+    "textEn": "Select collection Adi TraveTek API and click View complete documentation",
+    "image": "image/0003.png"
+  },{
+    "id": 4,
+    "textTh": "จะเป็นหน้าแก้ไขข้อมูลของ API XMLOUT สามารถแก้ไขข้อมูลได้ Update Real Time",
+    "textEn": "Will be the page to edit the data of XMLOUT API and can edit the data in real time",
+    "image": "image/0004.png"
+  },{
+    "id": 5,
+    "textTh": "",
+    "textEn": "",
+    "image": "image/0005.png"
+  },{
+    "id": 6,
+    "textTh": "สามารถปรับแต่งหน้า Web page โดยเลือก Publish doc > Postman > Publish",
+    "textEn": "Can customize the Web page by selecting Pubsh doc > Postman > Publish",
+    "image": "image/0006.png"
+  },{
+    "id": 7,
+    "textTh": "1. คือ URL ของ Webpage \n 2. คือเลือกปรับแต่ง Theme ของ Webpage",
+    "textEn": "1. is the URL of the Webpage \n 2. is the selected theme of the Webpage",
+    "image": "image/0007.png"
+  },{
+    "id": 8,
+    "textTh": "หน้าปรับแต่งของ Webpage",
+    "textEn": "Webpage customization page",
+    "image": "image/0008.png"
+  },{
+    "id": 9,
+    "textTh": "แก้ไข ตัวอย่างการเรียกใช้ API ด้วยการเพิ่ม Example ของ API ที่ต้องการเรียกใช้",
+    "textEn": "Edit the example of calling the API by adding the Example of the API you want to call",
+    "image": "image/0009.png"
+  },{
+    "id": 10,
+    "textTh": "จาก หน้า 9 จะแสดงบนหน้า Webpage ดังนี้",
+    "textEn": "From page 9 will show on the Webpage as follows",
+    "image": "image/0010.png"
+  },{
+    "id": 11,
+    "textTh": "ตารางจะมีเครื่องมือในการวาด และแก้ไขข้อความเองด้วยมือ",
+    "textEn": "The table will have tools to draw and edit text yourself",
+    "image": "image/0011.png"
+  }
+]
